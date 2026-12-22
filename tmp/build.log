@@ -1,4 +1,4 @@
-Build started: 2026-12-21 20:54:15 UTC
+Build started: 2026-12-22 05:55:56 UTC
 geoip.dat size: 35166961 bytes
 ---
 go: downloading go1.24.0 (linux/amd64)
@@ -262,4 +262,4 @@ WARN: priority 1 is shared by [AE AF AG AI AL AM AO AQ AR AS AT AU AW AX AZ BA B
 done → ./output/geoip-country.mmdb
 ---
 mmdb size: 10547576 bytes
-Build finished: 2026-12-21 20:54:35 UTC
+Build finished: 2026-12-22 05:56:15 UTC

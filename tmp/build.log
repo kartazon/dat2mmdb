@@ -1,5 +1,5 @@
-Build started: 2027-01-02 05:19:07 UTC
-geoip.dat size: 35383749 bytes
+Build started: 2027-01-02 17:59:24 UTC
+geoip.dat size: 35352277 bytes
 ---
 go: downloading go1.24.0 (linux/amd64)
 WARN: priority 1 is shared by [AE AF AG AI AL AM AO AQ AR AS AT AU AW AX AZ BA BB BD BE BF BG BH BI BJ BL BM BN BO BQ BR BS BT BV BW BY BZ CA CC CD CF CG CH CI CK CL CM CO CR CU CV CW CX CY CZ DE DJ DK DM DO DZ EC EE EG EH ER ES ET FI FJ FK FM FO FR GA GB GD GE GF GG GH GI GL GM GN GP GQ GR GS GT GU GW GY HK HM HN HR HT HU ID IE IL IM IN IO IQ IR IS IT JE JM JO JP KE KG KH KI KM KN KP KR KW KY KZ LA LB LC LI LK LR LS LT LU LV LY MA MC MD ME MF MG MH MK ML MM MN MO MP MQ MR MS MT MU MV MW MX MY MZ NA NC NE NF NG NI NL NO NP NR NU NZ OM PA PE PF PG PH PK PL PM PN PR PS PT PW PY QA RE RO RS RU RW SA SB SC SD SE SG SH SI SJ SK SL SM SN SO SR SS ST SV SX SY SZ TC TD TF TG TH TJ TK TL TM TN TO TR TT TV TW TZ UA UG UM US UY UZ VA VC VE VG VI VN VU WF WS XK YE YT ZA ZM ZW ZZ] — alphabetically first (AE) will win on conflict
@@ -7,43 +7,43 @@ WARN: priority 1 is shared by [AE AF AG AI AL AM AO AQ AR AS AT AU AW AX AZ BA B
   [priority=  1] tag=ZZ                        inserted=5 skipped=0
   [priority=  1] tag=ZW                        inserted=502 skipped=0
   [priority=  1] tag=ZM                        inserted=411 skipped=0
-  [priority=  1] tag=ZA                        inserted=8976 skipped=0
+  [priority=  1] tag=ZA                        inserted=8975 skipped=0
   [priority=  1] tag=YT                        inserted=166 skipped=0
   [priority=  1] tag=YE                        inserted=303 skipped=0
   [priority=  1] tag=XK                        inserted=257 skipped=0
   [priority=  1] tag=WS                        inserted=196 skipped=0
   [priority=  1] tag=WF                        inserted=141 skipped=0
   [priority=  1] tag=VU                        inserted=359 skipped=0
-  [priority=  1] tag=VN                        inserted=4292 skipped=0
+  [priority=  1] tag=VN                        inserted=4291 skipped=0
   [priority=  1] tag=VI                        inserted=363 skipped=0
-  [priority=  1] tag=VG                        inserted=755 skipped=0
+  [priority=  1] tag=VG                        inserted=746 skipped=0
   [priority=  1] tag=VE                        inserted=2025 skipped=0
   [priority=  1] tag=VC                        inserted=217 skipped=0
   [priority=  1] tag=VA                        inserted=243 skipped=0
   [priority=  1] tag=UZ                        inserted=1015 skipped=0
   [priority=  1] tag=UY                        inserted=563 skipped=0
-  [priority=  1] tag=US                        inserted=250512 skipped=0
+  [priority=  1] tag=US                        inserted=250702 skipped=0
   [priority=  1] tag=UM                        inserted=96 skipped=0
   [priority=  1] tag=UG                        inserted=515 skipped=0
-  [priority=  1] tag=UA                        inserted=8790 skipped=0
-  [priority=  1] tag=TZ                        inserted=710 skipped=0
+  [priority=  1] tag=UA                        inserted=8800 skipped=0
+  [priority=  1] tag=TZ                        inserted=717 skipped=0
   [priority=  1] tag=TW                        inserted=12751 skipped=0
   [priority=  1] tag=TV                        inserted=197 skipped=0
   [priority=  1] tag=TT                        inserted=382 skipped=0
-  [priority=  1] tag=TR                        inserted=7304 skipped=0
+  [priority=  1] tag=TR                        inserted=7299 skipped=0
   [priority=  1] tag=TO                        inserted=176 skipped=0
   [priority=  1] tag=TN                        inserted=407 skipped=0
   [priority=  1] tag=TM                        inserted=225 skipped=0
   [priority=  1] tag=TL                        inserted=231 skipped=0
   [priority=  1] tag=TK                        inserted=141 skipped=0
   [priority=  1] tag=TJ                        inserted=395 skipped=0
-  [priority=  1] tag=TH                        inserted=4273 skipped=0
+  [priority=  1] tag=TH                        inserted=4265 skipped=0
   [priority=  1] tag=TG                        inserted=222 skipped=0
   [priority=  1] tag=TF                        inserted=47 skipped=0
   [priority=  1] tag=TD                        inserted=238 skipped=0
   [priority=  1] tag=TC                        inserted=164 skipped=0
   [priority=  1] tag=SZ                        inserted=230 skipped=0
-  [priority=  1] tag=SY                        inserted=505 skipped=0
+  [priority=  1] tag=SY                        inserted=504 skipped=0
   [priority=  1] tag=SX                        inserted=143 skipped=0
   [priority=  1] tag=SV                        inserted=611 skipped=0
   [priority=  1] tag=ST                        inserted=182 skipped=0
@@ -55,41 +55,41 @@ WARN: priority 1 is shared by [AE AF AG AI AL AM AO AQ AR AS AT AU AW AX AZ BA B
   [priority=  1] tag=SL                        inserted=262 skipped=0
   [priority=  1] tag=SK                        inserted=2212 skipped=0
   [priority=  1] tag=SJ                        inserted=79 skipped=0
-  [priority=  1] tag=SI                        inserted=1719 skipped=0
+  [priority=  1] tag=SI                        inserted=1718 skipped=0
   [priority=  1] tag=SH                        inserted=91 skipped=0
-  [priority=  1] tag=SG                        inserted=68895 skipped=0
-  [priority=  1] tag=SE                        inserted=15272 skipped=0
+  [priority=  1] tag=SG                        inserted=68981 skipped=0
+  [priority=  1] tag=SE                        inserted=15384 skipped=0
   [priority=  1] tag=SD                        inserted=274 skipped=0
-  [priority=  1] tag=SC                        inserted=5629 skipped=0
+  [priority=  1] tag=SC                        inserted=5626 skipped=0
   [priority=  1] tag=SB                        inserted=338 skipped=0
   [priority=  1] tag=SA                        inserted=3058 skipped=0
   [priority=  1] tag=RW                        inserted=316 skipped=0
-  [priority=  1] tag=RU                        inserted=28652 skipped=0
-  [priority=  1] tag=RS                        inserted=1632 skipped=0
-  [priority=  1] tag=RO                        inserted=6301 skipped=0
+  [priority=  1] tag=RU                        inserted=28590 skipped=0
+  [priority=  1] tag=RS                        inserted=1650 skipped=0
+  [priority=  1] tag=RO                        inserted=6298 skipped=0
   [priority=  1] tag=RE                        inserted=445 skipped=0
   [priority=  1] tag=QA                        inserted=1009 skipped=0
   [priority=  1] tag=PY                        inserted=822 skipped=0
   [priority=  1] tag=PW                        inserted=173 skipped=0
-  [priority=  1] tag=PT                        inserted=4002 skipped=0
+  [priority=  1] tag=PT                        inserted=4001 skipped=0
   [priority=  1] tag=PS                        inserted=709 skipped=0
   [priority=  1] tag=PR                        inserted=1886 skipped=0
   [priority=  1] tag=PN                        inserted=64 skipped=0
   [priority=  1] tag=PM                        inserted=165 skipped=0
-  [priority=  1] tag=PL                        inserted=18641 skipped=0
-  [priority=  1] tag=PK                        inserted=2403 skipped=0
-  [priority=  1] tag=PH                        inserted=4184 skipped=0
+  [priority=  1] tag=PL                        inserted=18638 skipped=0
+  [priority=  1] tag=PK                        inserted=2402 skipped=0
+  [priority=  1] tag=PH                        inserted=4183 skipped=0
   [priority=  1] tag=PG                        inserted=494 skipped=0
   [priority=  1] tag=PF                        inserted=316 skipped=0
-  [priority=  1] tag=PE                        inserted=2476 skipped=0
+  [priority=  1] tag=PE                        inserted=2475 skipped=0
   [priority=  1] tag=PA                        inserted=1519 skipped=0
-  [priority=  1] tag=OM                        inserted=884 skipped=0
+  [priority=  1] tag=OM                        inserted=883 skipped=0
   [priority=  1] tag=NZ                        inserted=5041 skipped=0
   [priority=  1] tag=NU                        inserted=138 skipped=0
   [priority=  1] tag=NR                        inserted=170 skipped=0
   [priority=  1] tag=NP                        inserted=923 skipped=0
-  [priority=  1] tag=NO                        inserted=5388 skipped=0
-  [priority=  1] tag=NL                        inserted=179076 skipped=0
+  [priority=  1] tag=NO                        inserted=5387 skipped=0
+  [priority=  1] tag=NL                        inserted=179092 skipped=0
   [priority=  1] tag=NI                        inserted=373 skipped=0
   [priority=  1] tag=NG                        inserted=2047 skipped=0
   [priority=  1] tag=NF                        inserted=138 skipped=0
@@ -97,8 +97,8 @@ WARN: priority 1 is shared by [AE AF AG AI AL AM AO AQ AR AS AT AU AW AX AZ BA B
   [priority=  1] tag=NC                        inserted=239 skipped=0
   [priority=  1] tag=NA                        inserted=396 skipped=0
   [priority=  1] tag=MZ                        inserted=384 skipped=0
-  [priority=  1] tag=MY                        inserted=4900 skipped=0
-  [priority=  1] tag=MX                        inserted=7853 skipped=0
+  [priority=  1] tag=MY                        inserted=4896 skipped=0
+  [priority=  1] tag=MX                        inserted=7850 skipped=0
   [priority=  1] tag=MW                        inserted=310 skipped=0
   [priority=  1] tag=MV                        inserted=302 skipped=0
   [priority=  1] tag=MU                        inserted=10141 skipped=0
@@ -108,10 +108,10 @@ WARN: priority 1 is shared by [AE AF AG AI AL AM AO AQ AR AS AT AU AW AX AZ BA B
   [priority=  1] tag=MQ                        inserted=293 skipped=0
   [priority=  1] tag=MP                        inserted=145 skipped=0
   [priority=  1] tag=MO                        inserted=991 skipped=0
-  [priority=  1] tag=MN                        inserted=654 skipped=0
+  [priority=  1] tag=MN                        inserted=655 skipped=0
   [priority=  1] tag=MM                        inserted=865 skipped=0
   [priority=  1] tag=ML                        inserted=237 skipped=0
-  [priority=  1] tag=MK                        inserted=544 skipped=0
+  [priority=  1] tag=MK                        inserted=547 skipped=0
   [priority=  1] tag=MH                        inserted=173 skipped=0
   [priority=  1] tag=MG                        inserted=279 skipped=0
   [priority=  1] tag=MF                        inserted=199 skipped=0
@@ -120,9 +120,9 @@ WARN: priority 1 is shared by [AE AF AG AI AL AM AO AQ AR AS AT AU AW AX AZ BA B
   [priority=  1] tag=MC                        inserted=419 skipped=0
   [priority=  1] tag=MA                        inserted=853 skipped=0
   [priority=  1] tag=LY                        inserted=328 skipped=0
-  [priority=  1] tag=LV                        inserted=2105 skipped=0
-  [priority=  1] tag=LU                        inserted=2605 skipped=0
-  [priority=  1] tag=LT                        inserted=5741 skipped=0
+  [priority=  1] tag=LV                        inserted=2095 skipped=0
+  [priority=  1] tag=LU                        inserted=2596 skipped=0
+  [priority=  1] tag=LT                        inserted=5733 skipped=0
   [priority=  1] tag=LS                        inserted=213 skipped=0
   [priority=  1] tag=LR                        inserted=263 skipped=0
   [priority=  1] tag=LK                        inserted=2230 skipped=0
@@ -133,97 +133,97 @@ WARN: priority 1 is shared by [AE AF AG AI AL AM AO AQ AR AS AT AU AW AX AZ BA B
   [priority=  1] tag=KZ                        inserted=2734 skipped=0
   [priority=  1] tag=KY                        inserted=306 skipped=0
   [priority=  1] tag=KW                        inserted=700 skipped=0
-  [priority=  1] tag=KR                        inserted=6584 skipped=0
+  [priority=  1] tag=KR                        inserted=6583 skipped=0
   [priority=  1] tag=KP                        inserted=789 skipped=0
   [priority=  1] tag=KN                        inserted=261 skipped=0
   [priority=  1] tag=KM                        inserted=200 skipped=0
   [priority=  1] tag=KI                        inserted=269 skipped=0
-  [priority=  1] tag=KH                        inserted=958 skipped=0
-  [priority=  1] tag=KG                        inserted=574 skipped=0
+  [priority=  1] tag=KH                        inserted=957 skipped=0
+  [priority=  1] tag=KG                        inserted=573 skipped=0
   [priority=  1] tag=KE                        inserted=1793 skipped=0
-  [priority=  1] tag=JP                        inserted=32527 skipped=0
+  [priority=  1] tag=JP                        inserted=32519 skipped=0
   [priority=  1] tag=JO                        inserted=761 skipped=0
   [priority=  1] tag=JM                        inserted=434 skipped=0
   [priority=  1] tag=JE                        inserted=362 skipped=0
-  [priority=  1] tag=IT                        inserted=15596 skipped=0
+  [priority=  1] tag=IT                        inserted=15608 skipped=0
   [priority=  1] tag=IS                        inserted=1093 skipped=0
   [priority=  1] tag=IR                        inserted=2911 skipped=0
   [priority=  1] tag=IQ                        inserted=1994 skipped=0
   [priority=  1] tag=IO                        inserted=135 skipped=0
-  [priority=  1] tag=IN                        inserted=25537 skipped=0
+  [priority=  1] tag=IN                        inserted=25536 skipped=0
   [priority=  1] tag=IM                        inserted=469 skipped=0
-  [priority=  1] tag=IL                        inserted=5365 skipped=0
+  [priority=  1] tag=IL                        inserted=5366 skipped=0
   [priority=  1] tag=IE                        inserted=11628 skipped=0
-  [priority=  1] tag=ID                        inserted=11806 skipped=0
+  [priority=  1] tag=ID                        inserted=11804 skipped=0
   [priority=  1] tag=HU                        inserted=3291 skipped=0
   [priority=  1] tag=HT                        inserted=292 skipped=0
   [priority=  1] tag=HR                        inserted=1382 skipped=0
   [priority=  1] tag=HN                        inserted=814 skipped=0
   [priority=  1] tag=HM                        inserted=58 skipped=0
-  [priority=  1] tag=HK                        inserted=22792 skipped=0
+  [priority=  1] tag=HK                        inserted=22765 skipped=0
   [priority=  1] tag=GY                        inserted=231 skipped=0
   [priority=  1] tag=GW                        inserted=200 skipped=0
   [priority=  1] tag=GU                        inserted=450 skipped=0
   [priority=  1] tag=GT                        inserted=1037 skipped=0
   [priority=  1] tag=GS                        inserted=72 skipped=0
-  [priority=  1] tag=GR                        inserted=3038 skipped=0
+  [priority=  1] tag=GR                        inserted=3037 skipped=0
   [priority=  1] tag=GQ                        inserted=193 skipped=0
   [priority=  1] tag=GP                        inserted=357 skipped=0
   [priority=  1] tag=GN                        inserted=257 skipped=0
   [priority=  1] tag=GM                        inserted=236 skipped=0
   [priority=  1] tag=GL                        inserted=306 skipped=0
   [priority=  1] tag=GI                        inserted=295 skipped=0
-  [priority=  1] tag=GH                        inserted=731 skipped=0
+  [priority=  1] tag=GH                        inserted=730 skipped=0
   [priority=  1] tag=GG                        inserted=246 skipped=0
-  [priority=  1] tag=GF                        inserted=240 skipped=0
-  [priority=  1] tag=GE                        inserted=1049 skipped=0
+  [priority=  1] tag=GF                        inserted=237 skipped=0
+  [priority=  1] tag=GE                        inserted=1048 skipped=0
   [priority=  1] tag=GD                        inserted=257 skipped=0
-  [priority=  1] tag=GB                        inserted=73808 skipped=0
+  [priority=  1] tag=GB                        inserted=73745 skipped=0
   [priority=  1] tag=GA                        inserted=248 skipped=0
-  [priority=  1] tag=FR                        inserted=43508 skipped=0
+  [priority=  1] tag=FR                        inserted=43520 skipped=0
   [priority=  1] tag=FO                        inserted=169 skipped=0
   [priority=  1] tag=FM                        inserted=224 skipped=0
   [priority=  1] tag=FK                        inserted=150 skipped=0
   [priority=  1] tag=FJ                        inserted=284 skipped=0
   [priority=  1] tag=FI                        inserted=26795 skipped=0
   [priority=  1] tag=ET                        inserted=299 skipped=0
-  [priority=  1] tag=ES                        inserted=20205 skipped=0
+  [priority=  1] tag=ES                        inserted=20204 skipped=0
   [priority=  1] tag=ER                        inserted=190 skipped=0
   [priority=  1] tag=EH                        inserted=73 skipped=0
-  [priority=  1] tag=EG                        inserted=1359 skipped=0
-  [priority=  1] tag=EE                        inserted=2792 skipped=0
+  [priority=  1] tag=EG                        inserted=1358 skipped=0
+  [priority=  1] tag=EE                        inserted=2789 skipped=0
   [priority=  1] tag=EC                        inserted=1692 skipped=0
   [priority=  1] tag=DZ                        inserted=567 skipped=0
   [priority=  1] tag=DO                        inserted=1475 skipped=0
   [priority=  1] tag=DM                        inserted=223 skipped=0
-  [priority=  1] tag=DK                        inserted=5797 skipped=0
+  [priority=  1] tag=DK                        inserted=5794 skipped=0
   [priority=  1] tag=DJ                        inserted=347 skipped=0
-  [priority=  1] tag=DE                        inserted=78256 skipped=0
-  [priority=  1] tag=CZ                        inserted=6528 skipped=0
-  [priority=  1] tag=CY                        inserted=1862 skipped=0
+  [priority=  1] tag=DE                        inserted=78249 skipped=0
+  [priority=  1] tag=CZ                        inserted=6525 skipped=0
+  [priority=  1] tag=CY                        inserted=1861 skipped=0
   [priority=  1] tag=CX                        inserted=102 skipped=0
   [priority=  1] tag=CW                        inserted=302 skipped=0
   [priority=  1] tag=CV                        inserted=290 skipped=0
   [priority=  1] tag=CU                        inserted=248 skipped=0
-  [priority=  1] tag=CR                        inserted=1182 skipped=0
-  [priority=  1] tag=CO                        inserted=5468 skipped=0
+  [priority=  1] tag=CR                        inserted=1181 skipped=0
+  [priority=  1] tag=CO                        inserted=5467 skipped=0
   [priority=  1] tag=CM                        inserted=458 skipped=0
-  [priority=  1] tag=CL                        inserted=11177 skipped=0
+  [priority=  1] tag=CL                        inserted=11176 skipped=0
   [priority=  1] tag=CK                        inserted=151 skipped=0
   [priority=  1] tag=CI                        inserted=609 skipped=0
-  [priority=  1] tag=CH                        inserted=58988 skipped=0
+  [priority=  1] tag=CH                        inserted=59100 skipped=0
   [priority=  1] tag=CG                        inserted=247 skipped=0
   [priority=  1] tag=CF                        inserted=193 skipped=0
   [priority=  1] tag=CD                        inserted=519 skipped=0
   [priority=  1] tag=CC                        inserted=80 skipped=0
-  [priority=  1] tag=CA                        inserted=63235 skipped=0
-  [priority=  1] tag=BZ                        inserted=454 skipped=0
+  [priority=  1] tag=CA                        inserted=63271 skipped=0
+  [priority=  1] tag=BZ                        inserted=453 skipped=0
   [priority=  1] tag=BY                        inserted=867 skipped=0
   [priority=  1] tag=BW                        inserted=334 skipped=0
   [priority=  1] tag=BV                        inserted=52 skipped=0
   [priority=  1] tag=BT                        inserted=333 skipped=0
   [priority=  1] tag=BS                        inserted=403 skipped=0
-  [priority=  1] tag=BR                        inserted=27961 skipped=0
+  [priority=  1] tag=BR                        inserted=27954 skipped=0
   [priority=  1] tag=BQ                        inserted=148 skipped=0
   [priority=  1] tag=BO                        inserted=696 skipped=0
   [priority=  1] tag=BN                        inserted=294 skipped=0
@@ -232,34 +232,34 @@ WARN: priority 1 is shared by [AE AF AG AI AL AM AO AQ AR AS AT AU AW AX AZ BA B
   [priority=  1] tag=BJ                        inserted=274 skipped=0
   [priority=  1] tag=BI                        inserted=204 skipped=0
   [priority=  1] tag=BH                        inserted=640 skipped=0
-  [priority=  1] tag=BG                        inserted=3927 skipped=0
+  [priority=  1] tag=BG                        inserted=3925 skipped=0
   [priority=  1] tag=BF                        inserted=328 skipped=0
-  [priority=  1] tag=BE                        inserted=74101 skipped=0
-  [priority=  1] tag=BD                        inserted=5552 skipped=0
-  [priority=  1] tag=BB                        inserted=363 skipped=0
+  [priority=  1] tag=BE                        inserted=74117 skipped=0
+  [priority=  1] tag=BD                        inserted=5506 skipped=0
+  [priority=  1] tag=BB                        inserted=367 skipped=0
   [priority=  1] tag=BA                        inserted=614 skipped=0
   [priority=  1] tag=AZ                        inserted=886 skipped=0
   [priority=  1] tag=AX                        inserted=212 skipped=0
   [priority=  1] tag=AW                        inserted=195 skipped=0
-  [priority=  1] tag=AU                        inserted=86799 skipped=0
-  [priority=  1] tag=AT                        inserted=8005 skipped=0
+  [priority=  1] tag=AU                        inserted=86795 skipped=0
+  [priority=  1] tag=AT                        inserted=7998 skipped=0
   [priority=  1] tag=AS                        inserted=494 skipped=0
-  [priority=  1] tag=AR                        inserted=7334 skipped=0
+  [priority=  1] tag=AR                        inserted=7332 skipped=0
   [priority=  1] tag=AQ                        inserted=943 skipped=0
   [priority=  1] tag=AO                        inserted=686 skipped=0
-  [priority=  1] tag=AM                        inserted=1156 skipped=0
+  [priority=  1] tag=AM                        inserted=1154 skipped=0
   [priority=  1] tag=AL                        inserted=1599 skipped=0
   [priority=  1] tag=AI                        inserted=209 skipped=0
   [priority=  1] tag=AG                        inserted=364 skipped=0
   [priority=  1] tag=AF                        inserted=923 skipped=0
-  [priority=  1] tag=AE                        inserted=6857 skipped=0
+  [priority=  1] tag=AE                        inserted=6851 skipped=0
   [priority= 70] tag=FASTLY                    inserted=95 skipped=0
   [priority= 75] tag=CLOUDFLARE                inserted=926 skipped=0
   [priority= 76] tag=CLOUDFRONT                inserted=249 skipped=0
   [priority= 80] tag=TELEGRAM                  inserted=12 skipped=0
-  [priority= 90] tag=RE-FILTER                 inserted=25277 skipped=0
+  [priority= 90] tag=RE-FILTER                 inserted=25993 skipped=0
   [priority=100] tag=RU-WHITELIST              inserted=30222 skipped=0
 done → ./output/geoip-country.mmdb
 ---
-mmdb size: 10566175 bytes
-Build finished: 2027-01-02 05:19:27 UTC
+mmdb size: 10602295 bytes
+Build finished: 2027-01-02 17:59:43 UTC
